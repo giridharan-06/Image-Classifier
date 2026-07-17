@@ -1,1 +1,4 @@
-pip install tensorflow opencv-python numpy
+
+tensorflow
+opencv-python
+numpy
