@@ -1,13 +1,10 @@
 import cv2
 import numpy as np
 import tensorflow as tf
-from google.colab import files
 
-# Upload an image
-uploaded = files.upload()
 
-# Get the uploaded image name
-image_path = list(uploaded.keys())[0]
+#uploaded image
+image_path = "sample.jpg"
 
 # Load the pre-trained MobileNetV2 model
 model = tf.keras.applications.MobileNetV2(weights="imagenet")
